@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Servicell - Catálogo Refurbished Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#007239",
+                        "tertiary-container": "#bcbdff",
+                        "inverse-on-surface": "#313030",
+                        "error-container": "#93000a",
+                        "surface-container": "#201f1f",
+                        "on-secondary-fixed": "#00210c",
+                        "secondary-fixed-dim": "#00e479",
+                        "surface-tint": "#3cd7ff",
+                        "on-error": "#690005",
+                        "on-primary-fixed": "#001f27",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary": "#dddbff",
+                        "on-secondary": "#003919",
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-fixed": "#60ff99",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary-fixed": "#07006c",
+                        "secondary-container": "#34ff8d",
+                        "secondary": "#f5fff3",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary": "#1000a9",
+                        "primary": "#a8e8ff",
+                        "outline": "#859398",
+                        "on-surface": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        "tertiary-fixed": "#e1e0ff",
+                        "tertiary-fixed-dim": "#c0c1ff",
+                        "on-secondary-fixed-variant": "#005228",
+                        "background": "#131313",
+                        "on-primary-fixed-variant": "#004e5f",
+                        "surface-dim": "#131313",
+                        "surface-container-lowest": "#0e0e0e",
+                        "primary-fixed-dim": "#3cd7ff",
+                        "on-tertiary-container": "#3939c7",
+                        "on-surface-variant": "#bbc9cf",
+                        "on-primary-container": "#00586b",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#00677e",
+                        "primary-fixed": "#b4ebff",
+                        "error": "#ffb4ab",
+                        "primary-container": "#00d4ff",
+                        "on-primary": "#003642",
+                        "surface": "#131313",
+                        "outline-variant": "#3c494e",
+                        "surface-variant": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Geist"],
+                        "display-lg": ["Sora"],
+                        "body-lg": ["Geist"],
+                        "display-lg-mobile": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.2);
+        }
+        .neon-glow-secondary {
+            box-shadow: 0 0 15px rgba(96, 255, 153, 0.2);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+        /* Hide scrollbar for clean horizontal scrolls */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md pt-20">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop h-20 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-[0_0_15px_rgba(0,212,255,0.1)]">
+<div class="flex items-center gap-gutter">
+<h1 class="font-display-lg text-primary tracking-tighter text-glow">Servicell</h1>
+<nav class="hidden md:flex gap-base">
+<a class="font-label-sm text-label-sm px-4 py-2 text-primary border-b-2 border-primary pb-1 hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="home.html">Inicio</a>
+<a class="font-label-sm text-label-sm px-4 py-2 text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Servicio Técnico</a>
+<a class="font-label-sm text-label-sm px-4 py-2 text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="catalogo.html">Celulares Refurbished</a>
+<a class="font-label-sm text-label-sm px-4 py-2 text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Marcas</a>
+<a class="font-label-sm text-label-sm px-4 py-2 text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Testimonios</a>
+<a class="font-label-sm text-label-sm px-4 py-2 text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 scale-95 active:scale-90 transition-transform" href="#">Contacto</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex gap-2">
+<span class="material-symbols-outlined text-primary text-xl">verified</span>
+<span class="material-symbols-outlined text-primary text-xl">local_shipping</span>
+<span class="material-symbols-outlined text-primary text-xl">stars</span>
+<span class="material-symbols-outlined text-primary text-xl">chat</span>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-6 py-3 rounded-DEFAULT hover:bg-primary-container transition-colors neon-glow-primary">
+                Cotiza tu reparación
+            </button>
+</div>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<!-- Hero Section -->
+<section class="mb-12 text-center md:text-left flex flex-col md:flex-row items-center gap-gutter">
+<div class="flex-1">
+<h2 class="font-display-lg-mobile md:font-display-lg text-on-surface mb-4">Catálogo <span class="text-primary text-glow">Refurbished Premium</span></h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">Dispositivos de alta gama restaurados a perfección de fábrica. Rendimiento garantizado, estética impecable y un precio inteligente. La evolución del re-commerce tecnológico en Quito.</p>
+</div>
+</section>
+<div class="flex flex-col md:flex-row gap-gutter">
+<!-- Filters (Sidebar on md+) -->
+<aside class="w-full md:w-64 flex-shrink-0 mb-8 md:mb-0">
+<div class="glass-panel rounded-xl p-6 sticky top-24">
+<h3 class="font-headline-md text-primary mb-6 flex items-center gap-2 border-b border-outline-variant/30 pb-4">
+<span class="material-symbols-outlined">tune</span> Filtros
+                    </h3>
+<!-- Marca -->
+<div class="mb-6">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-3">MARCA</h4>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant flex items-center justify-center group-hover:border-primary transition-colors">
+<div class="w-3 h-3 bg-primary rounded-sm opacity-100"></div>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Apple</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant flex items-center justify-center group-hover:border-primary transition-colors"></div>
+<span class="font-body-md text-body-md text-on-surface">Samsung</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant flex items-center justify-center group-hover:border-primary transition-colors"></div>
+<span class="font-body-md text-body-md text-on-surface">Xiaomi</span>
+</label>
+</div>
+</div>
+<!-- Condición -->
+<div class="mb-6">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-3">CONDICIÓN ESTÉTICA</h4>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary/10 border border-primary text-primary font-label-sm text-label-sm py-2 rounded-DEFAULT neon-glow-primary">Grado A</button>
+<button class="flex-1 glass-panel border border-outline-variant/30 text-on-surface-variant font-label-sm text-label-sm py-2 rounded-DEFAULT hover:border-primary/50 transition-colors">Grado B</button>
+</div>
+</div>
+<!-- Precio Slider -->
+<div>
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-3">PRECIO MÁXIMO</h4>
+<input class="w-full h-1 bg-surface-variant rounded-lg appearance-none cursor-pointer accent-primary mb-2" max="1500" min="100" type="range" value="850"/>
+<div class="flex justify-between font-label-sm text-label-sm text-primary">
+<span>$100</span>
+<span class="text-secondary-fixed">$850</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<article class="glass-panel rounded-xl overflow-hidden group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.1)] flex flex-col">
+<div class="relative h-48 bg-surface-container-low flex items-center justify-center p-4">
+<img alt="iPhone 13 Pro" class="h-full object-contain drop-shadow-2xl group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern smartphone hovering slightly against a dark obsidian background in a high-tech studio setting. The phone features a glossy metallic edge and a sophisticated multi-lens camera array on the back. It is illuminated by sharp, electric blue edge lighting that highlights its premium refurbished condition. The overall aesthetic is futuristic, precise, and professional, perfectly aligning with a cyber-tech visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZEPD2gR7ClyMTh0OVnWjIXaE22CJ2epAq81Mnl92d_26kxieJSkVy8lPVj6cLRrt89_nOGhxc5qFVPuoKaLKsX_c7VxdcqHeVz0PtNS8nLt1h8Oho_6BjFfEy6bSMkfz_SyMqUfBARRUP9IIWg_RKRcUU9AcmkLLknXAnfX3IyfaXMIFkXiwwMgfUO5X6zMrbyPDHFQpSL9y8ts68uXOA1Qnq7KHMXEzegmuqIWnz2p7nmeTaFOlrI0yZZ-_nHqYZMNBwBUwyvBFW"/>
+<div class="absolute top-3 right-3 bg-secondary-fixed/20 border border-secondary-fixed text-secondary-fixed font-label-sm text-label-sm px-2 py-1 rounded flex items-center gap-1 neon-glow-secondary backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span> Garantía Incluida
+                        </div>
+<div class="absolute top-3 left-3 bg-surface/80 border border-outline-variant/30 text-on-surface font-label-sm text-label-sm px-2 py-1 rounded backdrop-blur-sm">
+                            256GB
+                        </div>
+</div>
+<div class="p-5 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-on-surface text-lg">iPhone 13 Pro</h3>
+<span class="font-body-md text-primary font-bold">$750</span>
+</div>
+<div class="flex items-center gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-primary neon-glow-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Grado A - Batería 98%</span>
+</div>
+<button class="mt-auto w-full bg-transparent border border-primary text-primary font-label-sm text-label-sm py-3 rounded-DEFAULT hover:bg-primary/10 transition-colors flex justify-center items-center gap-2">
+                            Ver detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="glass-panel rounded-xl overflow-hidden group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.1)] flex flex-col">
+<div class="relative h-48 bg-surface-container-low flex items-center justify-center p-4">
+<img alt="Samsung Galaxy S22 Ultra" class="h-full object-contain drop-shadow-2xl group-hover:scale-105 transition-transform duration-500" data-alt="A premium Android smartphone with a large curved display and a prominent camera module, positioned diagonally over a dark, high-contrast surface. The device emits a faint neon glow, emphasizing its flawless screen and refurbished quality. The lighting is cinematic, utilizing deep blacks and sharp electric blue highlights to create a high-end, cyber-tech atmosphere. The scene conveys technical mastery and top-tier reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJEfRsC11UU10YqQcYovQUQmjakqFT0OcGrr-mltj4xzg7ZMvj_wM8jrHVaKtDGI1S92GbrHKApLvldk3OMbzqYELg8xfukB2_JVmaqjqDqZVXu2XKXBSRwdRfi4Kok2MrrEV2yKg5kES7_GTda1mXJt6vlNPEFQOcTUOvC_dwQ_6uljW2N8G_pnMzGtqZz4UKzTXmNjisVUl5E3rEda2muRjX_AmUjuu3gQuuzqEpyRcD6K2VCLqTmzsudsMnURlymZw_4qqncQ0Y"/>
+<div class="absolute top-3 right-3 bg-secondary-fixed/20 border border-secondary-fixed text-secondary-fixed font-label-sm text-label-sm px-2 py-1 rounded flex items-center gap-1 neon-glow-secondary backdrop-blur-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span> Garantía Incluida
+                        </div>
+<div class="absolute top-3 left-3 bg-surface/80 border border-outline-variant/30 text-on-surface font-label-sm text-label-sm px-2 py-1 rounded backdrop-blur-sm">
+                            128GB
+                        </div>
+</div>
+<div class="p-5 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-on-surface text-lg">Galaxy S22 Ultra</h3>
+<span class="font-body-md text-primary font-bold">$680</span>
+</div>
+<div class="flex items-center gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-primary neon-glow-primary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Grado A - Batería 100%</span>
+</div>
+<button class="mt-auto w-full bg-transparent border border-primary text-primary font-label-sm text-label-sm py-3 rounded-DEFAULT hover:bg-primary/10 transition-colors flex justify-center items-center gap-2">
+                            Ver detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="glass-panel rounded-xl overflow-hidden group hover:border-primary/50 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,212,255,0.1)] flex flex-col">
+<div class="relative h-48 bg-surface-container-low flex items-center justify-center p-4">
+<img alt="iPhone 12" class="h-full object-contain drop-shadow-2xl group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, flat-edged smartphone resting on an obsidian glass surface, reflecting faintly. The device is shown from an angled perspective to highlight its pristine edges and dual-camera setup. Cool electric blue ambient lighting cuts through the dark studio environment, giving the scene a futuristic, cyber-tech vibe. The pristine condition of the phone implies expert refurbishment and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7A6dvlTlkUFl1ng7oYTDPrZqg4wfOfzjPBFdV5Uc6CX6y2FqK_6v1-6q6A8CPX0KgmaehLWDB-cFTHsIhLmORwQZ_P_-Lux0Z3E1f21Z9Xr_-LIiTqie-3Cb_ITP2bi4IaAe-ImF8T4Y1bXLSsSk2-tS4_almInXK1XBKWL3bKKbPHKrCkWXm8iK-wpTW-1Ln3JwwuRZPzroxKMN9tCory3FiVt2cmx3ta54aVmxUrYhrrgffk8w1p68wXkl7QN-qG_2TiZcpdPeh"/>
+<div class="absolute top-3 right-3 bg-surface/80 border border-outline-variant/30 text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded backdrop-blur-sm">
+                            Garantía 3m
+                        </div>
+<div class="absolute top-3 left-3 bg-surface/80 border border-outline-variant/30 text-on-surface font-label-sm text-label-sm px-2 py-1 rounded backdrop-blur-sm">
+                            64GB
+                        </div>
+</div>
+<div class="p-5 flex-1 flex flex-col">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-on-surface text-lg">iPhone 12</h3>
+<span class="font-body-md text-primary font-bold">$420</span>
+</div>
+<div class="flex items-center gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Grado B - Batería 89%</span>
+</div>
+<button class="mt-auto w-full bg-transparent border border-primary text-primary font-label-sm text-label-sm py-3 rounded-DEFAULT hover:bg-primary/10 transition-colors flex justify-center items-center gap-2">
+                            Ver detalles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+<!-- Info Section -->
+<section class="mt-24 mb-12">
+<h2 class="font-display-lg-mobile md:font-headline-md text-center text-on-surface mb-10">Por qué elegir nuestros Refurbished</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-panel p-8 rounded-xl text-center border-t-2 border-t-primary/50 hover:bg-surface-container/50 transition-colors">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<h3 class="font-headline-md text-lg text-on-surface mb-2">Envíos rápidos</h3>
+<p class="font-body-md text-on-surface-variant">Despacho exprés a nivel nacional. Recibe tu dispositivo seguro y listo para usar en tiempo récord.</p>
+</div>
+<div class="glass-panel p-8 rounded-xl text-center border-t-2 border-t-secondary-fixed/50 hover:bg-surface-container/50 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary-fixed mb-4" style="font-variation-settings: 'FILL' 1;">verified</span>
+<h3 class="font-headline-md text-lg text-on-surface mb-2">6 meses de garantía</h3>
+<p class="font-body-md text-on-surface-variant">Respaldo total en funcionamiento de hardware. Tu inversión está protegida por nuestros expertos.</p>
+</div>
+<div class="glass-panel p-8 rounded-xl text-center border-t-2 border-t-primary/50 hover:bg-surface-container/50 transition-colors">
+<span class="material-symbols-outlined text-4xl text-primary mb-4" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<h3 class="font-headline-md text-lg text-on-surface mb-2">Testeo en 40 puntos</h3>
+<p class="font-body-md text-on-surface-variant">Análisis de diagnóstico riguroso. Verificamos batería, cámaras, pantalla y sensores al detalle.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter bg-surface-container-lowest border-t border-outline-variant flat no shadows">
+<div class="md:col-span-1">
+<h2 class="font-display-lg text-primary mb-4 text-glow text-3xl">Servicell</h2>
+<p class="font-body-md text-on-surface-variant mb-6">Tech Mastery &amp; Express Reliability. Expertos en reparación y venta de dispositivos premium en Quito.</p>
+<p class="font-label-sm text-label-sm text-secondary-fixed">© 2024 Servicell Quito. Tech Mastery &amp; Express Reliability.</p>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-surface mb-4 border-b border-outline-variant/30 pb-2">NAVEGACIÓN</h4>
+<ul class="flex flex-col gap-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Inicio</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Servicio Técnico</a></li>
+<li><a class="text-secondary-fixed font-bold hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="catalogo.html">Celulares Refurbished</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Marcas</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-surface mb-4 border-b border-outline-variant/30 pb-2">SOPORTE</h4>
+<ul class="flex flex-col gap-3 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Testimonios</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Contacto</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Aviso de Privacidad</a></li>
+<li><a class="text-on-surface-variant hover:text-secondary-container transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Términos de Servicio</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-on-surface mb-4 border-b border-outline-variant/30 pb-2">UBICACIÓN</h4>
+<div class="flex items-start gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">location_on</span>
+<p class="font-body-md text-body-md text-on-surface-variant">Av. Amazonas y Naciones Unidas,<br/>Quito, Ecuador</p>
+</div>
+<div class="flex gap-4 mt-6">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-colors border border-outline-variant/30" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-primary hover:text-on-primary transition-colors border border-outline-variant/30" href="#"><span class="material-symbols-outlined">chat</span></a>
+</div>
+</div>
+</footer>
+</body></html>
